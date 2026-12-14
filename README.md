@@ -25,6 +25,37 @@ GitHub 이슈 하나가 안건 하나입니다. 의견은 이슈 댓글로 남�
 6. [#7](../../issues/7) 사용자 플로우 세부 (연결 즉시 Dock 화면 자동 표시 · 핫스팟 정보 저장 대수 · Android 대응) — 덱 6쪽
 7. [#8](../../issues/8) 성공 기준 v3 승인 — 덱 12쪽
 
+## 📚 포함된 스킬
+
+`.claude/skills/` 에 들어 있는 스킬입니다. 폴더를 추가하면 이 표에도 한 줄 추가해야 `README 스킬 표 검사` 가 통과합니다.
+
+| 스킬 | 한 줄 설명 |
+|---|---|
+| `agent-memory` | 세션 작업 내용을 로컬 기억 DB에 저장하고, 새 세션 시작 때 관련 맥락을 불러옴 |
+| `andrepathy` | Karpathy식 코딩 지침 — 묻지 않고 가정 · 과한 구현 · 무관한 코드 수정 · 기준 없는 코딩 방지 |
+| `ceo-brief` | 의사결정자 보고를 5장 두괄식 HTML 브리프로 작성 (결론 먼저 · As-Is/To-Be · 결정 카드) |
+| `claude-video` | 영상(YouTube·로컬 파일)을 보고 요약·화면 설명·시각별 핵심 장면·질의응답 |
+| `claude-video-learning` | 영상을 단계별 학습 자료(가로 A4 PDF + 인터랙티브 HTML)로 변환 |
+| `design-taste-frontend` | 랜딩·포트폴리오·리디자인에서 틀에 박힌 느낌 없는 프런트엔드 화면 설계 |
+| `drbfm-qa` | 하드웨어 설계 변경(기준→변경 회로도)을 변경점·DRBFM-QA 목록으로 정리 |
+| `find-skill` | 작업에 맞는 Claude Code 스킬을 카탈로그에서 찾아 추천 |
+| `firmware-map` | 펌웨어·임베디드 C 코드를 지식 그래프 기반 인터랙티브 탐색기로 정리 |
+| `frontend-design` | 새 UI 제작·개편 시 AI 티 나는 평범한 디자인을 피하는 시각 설계 지침 |
+| `grill-me` | 계획·설계를 집요한 인터뷰로 다듬기 |
+| `grilling` | 계획·결정·아이디어를 사용자에게 끈질기게 캐물어 검증 |
+| `hardware-map` | 회로도 PDF를 비전문가용 블록 관계도와 DRBFM 회로 검토용 인터랙티브 그래프로 변환 |
+| `humanizer` | AI 글쓰기 티를 걷어내고 자연스러운 사람 문체로 다듬기 |
+| `integration-board` | 여러 팀 작업이 한 제품으로 맞물리는지 보여 주는 통합 현황 HTML 보드 생성 |
+| `ponytail` | 실제로 되는 가장 단순하고 짧은 해법을 우선하는 코딩 지침 |
+| `progress-dashboard` | 프로젝트 진행을 FITogether Director Dashboard(스윔레인·4칩 요약)로 표시 |
+| `qa-swarm` | 역할별 가상 사용자 군단으로 웹앱의 엣지 케이스·막다른 길·다중 사용자 마찰 탐색 |
+| `remotion` | Remotion(React 기반)으로 프로그래밍 방식 영상 제작 시 애니메이션·오디오·구성 지침 |
+| `skill-creator` | 새 Claude Code 스킬을 반복적으로 만들고 시험·개선 |
+| `superpower` | 명세 → 구현 계획 → 시험 코드 순서를 강제하는 시니어 개발 워크플로 |
+| `understand` | 대형 코드베이스를 지식 그래프로 스캔하고 구조 대시보드로 시각화 |
+| `webapp-testing` | Playwright로 로컬 웹앱 기능 검증·UI 디버깅·스크린샷·브라우저 로그 확인 |
+| `workflow-designer` | 도메인·시스템 이름만 주면 질문 → 조사 → 층별 워크플로 지도 작성 |
+
 ## 폴더
 
 ```
